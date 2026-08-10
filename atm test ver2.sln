@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "atm test ver2", "atm test ver2\atm test ver2.vcxproj", "{2693BAF9-8337-4183-8A6A-DC50914AAA60}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Debug|x64.ActiveCfg = Debug|x64
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Debug|x64.Build.0 = Debug|x64
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Debug|x86.ActiveCfg = Debug|Win32
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Debug|x86.Build.0 = Debug|Win32
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Release|x64.ActiveCfg = Release|x64
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Release|x64.Build.0 = Release|x64
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Release|x86.ActiveCfg = Release|Win32
+		{2693BAF9-8337-4183-8A6A-DC50914AAA60}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E0432361-5990-4822-864A-602D0386FC45}
+	EndGlobalSection
+EndGlobal
